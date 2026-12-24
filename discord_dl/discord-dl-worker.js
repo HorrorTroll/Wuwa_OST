@@ -86,6 +86,46 @@ const FILES = {
     "https://cdn.discordapp.com/attachments/1582737386885095456/1582791459801661650/Summertime_Polaroid_feat._Wuthering_Waves_-_Single.zip",
   "Hold_On_For_Victory_-_Single.zip":
     "https://cdn.discordapp.com/attachments/1582737386885095456/1585321091092586526/Hold_On_For_Victory_-_Single.zip",
+  "Dreams_of_the_DeepOriginal_Game_Soundtrack.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582792911211200622/Dreams_of_the_DeepOriginal_Game_Soundtrack.zip",
+  "Requiem_of_the_BeyondOriginal_Game_Soundtrack_-_EP.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582792911659995167/Requiem_of_the_BeyondOriginal_Game_Soundtrack_-_EP.zip",
+  "To_the_FinaleOriginal_Game_Soundtrack_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582792912016769157/To_the_FinaleOriginal_Game_Soundtrack_-_Single.zip",
+  "When_You_Were_Dear_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1585560445534601296/When_You_Were_Dear_-_Single.zip",
+  "Endless_Pulse_Original_Game_Soundtrack_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582798281661227068/Endless_Pulse_Original_Game_Soundtrack_-_Single.zip",
+  "She_Who_Defies_All_MeasuresOriginal_Game_Soundtrack.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582798282080526447/She_Who_Defies_All_MeasuresOriginal_Game_Soundtrack.zip",
+  "Sun_Chasers_PathOriginal_Game_Soundtrack.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582798542030897223/Sun_Chasers_PathOriginal_Game_Soundtrack.zip",
+  "Theres_No_Moonlight_This_NightOriginal_Game_Soundtrack_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582798542895059094/Theres_No_Moonlight_This_NightOriginal_Game_Soundtrack_-_Single.zip",
+  "Eclipse_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1585577070849822790/Eclipse_-_Single.zip",
+  "Aphelion_Galbrenas_LullabyOriginal_Game_Soundtrack_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582800474292359168/Aphelion_Galbrenas_LullabyOriginal_Game_Soundtrack_-_Single.zip",
+  "Beautiful_TomorrowOriginal_Game_Soundtrack_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582800474963312640/Beautiful_TomorrowOriginal_Game_Soundtrack_-_Single.zip",
+  "Dawn_BreaksOriginal_Game_Soundtrack.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582800790710649063/Dawn_BreaksOriginal_Game_Soundtrack.zip",
+  "Stars_Intertwined_Music_Selection_Vol.2Original_Game_Soundtrack.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582800884323196949/Stars_Intertwined_Music_Selection_Vol.2Original_Game_Soundtrack.zip",
+  "Traveler_over_the_MountainsOriginal_Game_Soundtrack.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582800957593624646/Traveler_over_the_MountainsOriginal_Game_Soundtrack.zip",
+  "Where_the_Blade_Never_SleepsOriginal_Game_Soundtrack_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582800958067310634/Where_the_Blade_Never_SleepsOriginal_Game_Soundtrack_-_Single.zip",
+  "Katadori__Shape_of_Fate_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1585584827040530514/Katadori__Shape_of_Fate_-_Single.zip",
+  "Dawn_over_the_RuinsOriginal_Game_Soundtrack.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582802038872608960/Dawn_over_the_RuinsOriginal_Game_Soundtrack.zip",
+  "Slashing_Bloom_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582802169894150254/Slashing_Bloom_-_Single.zip",
+  "Slashing_BloomOriginal_Game_Soundtrack_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582802170326286468/Slashing_BloomOriginal_Game_Soundtrack_-_Single.zip",
+  "Unveil_feat._Nenne_-_Single.zip":
+    "https://cdn.discordapp.com/attachments/1582737386885095456/1582802170733006899/Unveil_feat._Nenne_-_Single.zip",
 };
 
 const cache = new Map();
